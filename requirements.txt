@@ -1,0 +1,7 @@
+streamlit>=1.18.0
+crewai>=0.11.0
+pillow>=9.0.0
+python-dotenv>=1.0.0
+pyttsx3>=2.90
+gTTS>=2.3.2
+fpdf>=1.7.2
